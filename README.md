@@ -3,3 +3,5 @@
 ### 内容包括：
 ### 第一章：为何需要向量数据库
 - [Why Are Vector Databases Needed](./Why%20Are%20Vector%20Databases%20Needed)
+### 第二章：向量嵌入
+- [Vector Embeddings](./Vector%20Embeddings)
