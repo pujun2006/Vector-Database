@@ -4,13 +4,15 @@ sentence_transformers==6.3.0
 jieba==0.42.1
 matplotlib==3.10.9
 faiss-cpu==1.16.0
+gensim==4.4.0
+
 
 
 torch==2.13.0
 transformers==4.57.6
 
 nltk==3.10.3
-gensim==4.4.0
+
 
 spacy==3.8.16
 networkx==3.4.2
