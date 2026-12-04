@@ -3,6 +3,7 @@ scikit-learn==1.7.2
 sentence_transformers==6.3.0
 jieba==0.42.1
 matplotlib==3.10.9
+faiss-cpu==1.16.0
 
 
 torch==2.13.0
