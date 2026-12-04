@@ -52,6 +52,7 @@ The sparsity characteristic of data.py代码是一套用于演示**维度灾难*
 #### 7. 运行结果
 <img width="1479" height="975" alt="755ea633-08ad-488d-98a6-154545283453" src="https://github.com/user-attachments/assets/eb3eadb5-67e8-4ead-a983-67ba2873e516" />
 <img width="1154" height="134" alt="12c47f61-0223-42a3-b968-6710d265f9fd" src="https://github.com/user-attachments/assets/00498071-b2f9-48cb-97e4-e367d9661485" />
+<img width="698" height="710" alt="8ec0fd35-f296-4a58-957b-9d806bcb84d4" src="https://github.com/user-attachments/assets/5eaa3f4e-cecb-4906-8b8d-f6aec12391b6" />
 
 
 ---
