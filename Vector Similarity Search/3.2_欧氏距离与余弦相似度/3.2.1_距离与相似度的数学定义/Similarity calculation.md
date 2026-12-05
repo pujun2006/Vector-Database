@@ -55,3 +55,7 @@ if __name__ == "__main__":
 
 * **`default_rng(42)` 隔离随机状态**：创建独立的随机数实例生成两个 3 维向量 `vector_a` 与 `vector_b`，避免污染全局随机种子。
 * **SciPy 结果转换**：`scipy.spatial.distance.cosine(u, v)` 返回的是**余弦距离**（$1 - \cos\theta$），因此打印相似度时需要用 `1.0 - cosine(vector_a, vector_b)` 还原为余弦相似度，与自定义函数结果相互印证。
+---
+### 四、 运行结果
+<img width="476" height="165" alt="070c2633-c196-4368-9918-9b711ed7f63c" src="https://github.com/user-attachments/assets/b57f076f-f891-47c2-9535-900f263d54b1" />
+
