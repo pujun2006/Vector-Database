@@ -1,4 +1,4 @@
-Brute-force search.py实现了暴力搜索**全量计算欧氏距离 + 精确返回 Top-$K$**的核心语义，同时针对**随机数隔离、精度与内存占用、Top-$K$ 选择效率**以及**输入边界校验**做了工程化升级。下面按模块逐层拆解。
+Brute-force search.py实现了暴力搜索**全量计算欧氏距离 + 精确返回 Top-$K$**的核心语义，同时针对**随机数隔离、精度与内存占用、Top-K 选择效率**以及**输入边界校验**做了工程化升级。下面按模块逐层拆解。
 
 ---
 
@@ -24,7 +24,7 @@ Brute-force search.py实现了暴力搜索**全量计算欧氏距离 + 精确返
 * **全量欧氏距离计算**：`cdist(q, db, metric="euclidean").reshape(-1)` 计算查询向量与库中全部 $N$ 个向量的欧氏距离，得到长度为 $N$ 的一维距离数组。这一步依然遍历全库，因此召回率保持 100%。
 * **先 `argpartition` 再局部 `argsort**`：
 * 原写法 `np.argsort(distances)[:top_k]` 会对全部 $N$ 个距离做完整排序，复杂度为 $O(N \log N)$。
-* 改进写法先用 `np.argpartition(distances, kth=k - 1)[:k]` 找出最小的 `k` 个候选索引（平均 $O(N)$，只保证第 `k-1` 小元素位置正确，前 `k` 个内部无序），再仅对这 `k` 个候选做 `np.argsort(distances[candidate_idx])` 排升序。当 $N$ 较大、$k$ 较小时，可省去大量无关元素的排序开销。
+* 改进写法先用 `np.argpartition(distances, kth=k - 1)[:k]` 找出最小的 `k` 个候选索引（平均 $O(N)$，只保证第 `k-1` 小元素位置正确，前 `k` 个内部无序），再仅对这 `k` 个候选做 `np.argsort(distances[candidate_idx])` 排升序。当 N 较大、k 较小时，可省去大量无关元素的排序开销。
 
 
 
