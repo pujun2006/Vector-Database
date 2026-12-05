@@ -1,4 +1,4 @@
-Similarity calculation.py代码展示了如何用 NumPy 实现**欧氏距离**与**余弦相似度**，并与 `scipy.spatial.distance` 的标准函数交叉验证，同时加入了**零向量保护**、**余弦值区间裁剪**和**现代随机数生成器 `default_rng**`。
+Similarity calculation.py代码展示了如何用 NumPy 实现**欧氏距离**与**余弦相似度**，并与 `scipy.spatial.distance` 的标准函数交叉验证，同时加入了**零向量保护**、**余弦值区间裁剪**和**现代随机数生成器 `default_rng`**。
 
 <img width="565" height="640" alt="08c60ba0-1c28-4bf8-bd2f-5c39ae754c28" src="https://github.com/user-attachments/assets/227979ad-fd13-4466-95fa-f2b2bdddb47c" />
 
