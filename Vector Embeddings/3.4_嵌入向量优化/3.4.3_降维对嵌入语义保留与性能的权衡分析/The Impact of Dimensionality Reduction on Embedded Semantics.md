@@ -34,7 +34,8 @@ The Impact of Dimensionality Reduction on Embedded Semantics.py代码围绕“�
 #### 1. `recall_at_k` 召回率评估
 
 * 对每条查询，分别在原始高维空间和降维空间中找出距离最近的 `k=10` 个样本索引集合（`orig_top_k` 与 `red_top_k`）。
-* 计算交集大小与 `k` 的比值（$\vert{}A \cap B\vert{} / k$），并对所有查询取平均。它直接回答：**“降维后搜出来的 Top-10，还有多少比例是原本高维空间里最相关的 Top-10？”**
+* 计算交集大小与 `k` 的比值（<img width="110" height="30" alt="89dace22-074d-42ab-a22b-6fed2b39436b" src="https://github.com/user-attachments/assets/ae138edc-70e1-4da0-8715-8ed55635467e" />
+），并对所有查询取平均。它直接回答：**“降维后搜出来的 Top-10，还有多少比例是原本高维空间里最相关的 Top-10？”**
 
 #### 2. 检索耗时对比
 
