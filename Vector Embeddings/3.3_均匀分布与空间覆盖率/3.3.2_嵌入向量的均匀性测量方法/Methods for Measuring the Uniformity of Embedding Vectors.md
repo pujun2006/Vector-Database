@@ -16,6 +16,7 @@ $$\mathcal{L}_{\text{uniform}}(t) = \log \left( \frac{1}{\vert{}\{(i,j): i < j\}
 
 
 其中 $z_i$ 为单位向量。值越低（越负），说明点对之间的平均排斥势越弱、分布越分散均匀。
+
 5. **`compute_effective_rank`**：先对向量按列中心化（减去各维度均值），做奇异值分解（SVD）得到奇异值 $\sigma_k$，归一化为概率分布 $p_k = \sigma_k / \sum_j \sigma_j$，再通过香农熵计算有效维度：
 
 $$\text{Effective Rank} = \exp\left( -\sum_k p_k \ln p_k \right)$$
@@ -23,7 +24,8 @@ $$\text{Effective Rank} = \exp\left( -\sum_k p_k \ln p_k \right)$$
 
 
 用于判断信息是集中在少数主方向，还是均匀分布在多个正交方向。
-6. **`evaluate_embedding_uniformity` 与 `main**`：整合上述指标，打印格式化摘要并返回包含中间数组与标量的字典。
+
+6. **`evaluate_embedding_uniformity` 与 `main`**：整合上述指标，打印格式化摘要并返回包含中间数组与标量的字典。
 
 ---
 
