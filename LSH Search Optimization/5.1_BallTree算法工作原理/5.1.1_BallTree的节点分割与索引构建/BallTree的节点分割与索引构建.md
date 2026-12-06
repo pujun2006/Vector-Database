@@ -61,4 +61,5 @@ $$r = \max_{\mathbf{x}\in S}\, d(\mathbf{x}, \mathbf{c})$$
 * `leaf_size` 过大：叶节点内线性扫描变重，失去树剪枝优势。通常在几十到数百之间根据维度与数据规模调优。
 
 
-* **子球重叠与高维退化：** 左右子球重叠越大，查询时两侧子树都可能满足剪枝下界条件 $d(\mathbf{q}, \mathbf{c}_{\text{child}}) - r_{\text{child}} < d_{\text{best}}$，导致回溯分支增多；维度很高时重叠加剧，这也是 BallTree 更适合中低维精确近邻、而超高维大规模近似检索常改用 LSH、IVF 或 HNSW 的原因。
+* **子球重叠与高维退化：** 左右子球重叠越大，查询时两侧子树都可能满足剪枝下界条件 <img width="280" height="28" alt="ca807ff5-2553-496f-8ef5-bb09a8d34367" src="https://github.com/user-attachments/assets/26e2a279-c8d1-4ff5-8694-a8cb41d0bd38" />
+，导致回溯分支增多；维度很高时重叠加剧，这也是 BallTree 更适合中低维精确近邻、而超高维大规模近似检索常改用 LSH、IVF 或 HNSW 的原因。
