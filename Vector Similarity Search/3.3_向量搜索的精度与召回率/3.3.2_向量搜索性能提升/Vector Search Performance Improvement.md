@@ -24,7 +24,7 @@ Vector Search Performance Improvement.py代码构建了一个完整的**向量�
 
 ### 3. 分块 + 线程池暴力检索：`parallel_block_topk`
 
-该函数将数据库按 `block_size` 切片后交由 `ThreadPoolExecutor` 并行计算块内局部 Top-$K$，最后合并各块结果并全局重排：
+该函数将数据库按 `block_size` 切片后交由 `ThreadPoolExecutor` 并行计算块内局部 Top-K，最后合并各块结果并全局重排：
 
 * **完整覆盖尾部数据**：使用 `range(0, n_db, block_size)` 切分，最后一块自动截断到 `min(start + block_size, n_db)`，修复了整除丢弃尾数的问题。
 * **定位对照角色**：每个块仍对块内全部向量算距离，属于**无剪枝并行化**，用来对比线程调度开销以及与真正索引剪枝的差距。
@@ -51,7 +51,7 @@ Vector Search Performance Improvement.py代码构建了一个完整的**向量�
 
 ## 二、 评测与主程序逻辑
 
-* **召回率与基准测时（`recall_at_k` 与 `benchmark_method`）**：`recall_at_k` 逐条计算预测 Top-$K$ 与精确暴力 Top-$K$ 的交集占比并取均值；`benchmark_method` 先执行一次预热调用减少冷启动干扰，再用 `time.perf_counter()` 统计总耗时与 `QPS = num_queries / elapsed`。
+* **召回率与基准测时（`recall_at_k` 与 `benchmark_method`）**：`recall_at_k` 逐条计算预测 Top-K 与精确暴力 Top-K 的交集占比并取均值；`benchmark_method` 先执行一次预热调用减少冷启动干扰，再用 `time.perf_counter()` 统计总耗时与 `QPS = num_queries / elapsed`。
 * **主流程对比**：在 `20,000 × 128` 数据与 `200` 条查询下，依次对比：
 1. 精确暴力检索（Baseline）
 2. 分块 + 多线程暴力检索（无剪枝）
