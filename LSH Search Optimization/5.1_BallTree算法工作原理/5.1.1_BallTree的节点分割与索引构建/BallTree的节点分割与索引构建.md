@@ -47,7 +47,8 @@ $$r = \max_{\mathbf{x}\in S}\, d(\mathbf{x}, \mathbf{c})$$
 
 2. **时间与空间复杂度：**
 * **建树时间：** 设样本数为 $N$、维度为 $D$。若每层近似平分且在当前层计算统计量/距离，建树复杂度通常在 $O(N \log N \cdot D)$ 到 $O(N \log^2 N \cdot D)$ 量级之间（视分割方式与距离计算开销而定）。
-* **空间复杂度：** 树节点数量约为 $O(N / \text{leaf\_size})$，每个节点存储中心向量、半径及左右子节点引用，整体约为 $O(N \cdot D)$（加上原数据存储）。
+* **空间复杂度：** 树节点数量约为 <img width="170" height="30" alt="66ef1a8a-9b0e-4342-85ee-bdcd7f7b0da0" src="https://github.com/user-attachments/assets/fc0e92a2-56b2-4c1a-bdf6-6dd494fafc75" />
+，每个节点存储中心向量、半径及左右子节点引用，整体约为 $O(N \cdot D)$（加上原数据存储）。
 
 
 
