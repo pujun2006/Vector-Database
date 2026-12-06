@@ -4,9 +4,9 @@ Node Splitting and Index Construction in BallTree.py代码完整覆盖了 **Ball
 
 每个节点代表数据空间中的一个超球体（Ball），保存了做空间索引和剪枝所需的最小关键信息：
 
-* **`center` 与 `radius**`：由 `_compute_ball` 计算。`center` 是当前子集点云的算术质心，`radius` 是所有点到 `center` 的最大欧氏距离。只要查询点到 `center` 的距离减去 `radius` 大于当前阈值，整个超球体内部就不可能存在更近的点。
-* **`indices` 与 `is_leaf**`：叶子节点（`is_leaf=True`）存储该球内实际包含的数据点在 `self.data` 中的行号索引，查询落到叶子时才逐点计算精确距离；内部节点（`is_leaf=False`）将 `indices` 设为 `None`，避免重复保存索引并明确区分中间节点与叶子节点。
-* **`left` 与 `right**`：分别指向左、右子超球体节点，构成一棵二叉树。
+* **`center` 与 `radius`**：由 `_compute_ball` 计算。`center` 是当前子集点云的算术质心，`radius` 是所有点到 `center` 的最大欧氏距离。只要查询点到 `center` 的距离减去 `radius` 大于当前阈值，整个超球体内部就不可能存在更近的点。
+* **`indices` 与 `is_leaf`**：叶子节点（`is_leaf=True`）存储该球内实际包含的数据点在 `self.data` 中的行号索引，查询落到叶子时才逐点计算精确距离；内部节点（`is_leaf=False`）将 `indices` 设为 `None`，避免重复保存索引并明确区分中间节点与叶子节点。
+* **`left` 与 `right`**：分别指向左、右子超球体节点，构成一棵二叉树。
 
 ---
 
