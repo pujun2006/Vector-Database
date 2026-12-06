@@ -17,7 +17,7 @@ Analysis of HNSW Index Time Complexity.py代码实现了一个可量化评估构
 
 ### 2. 距离度量、层内搜索与选边策略
 
-* **`_dist` 与 `_random_level**`：
+* **`_dist` 与 `_random_level`**：
 * `_dist` 计算两向量的**平方欧氏距离**（`np.dot(diff, diff)`），与标准欧氏距离单调等价，但省去了 `np.sqrt` 开方开销；仅在 `search` 最终返回结果时再做一次 `math.sqrt`。
 * `_random_level` 通过逆变换采样 `-math.log(u) * self.ml` 生成非负整数层号（`max(..., 1e-12)` 避免对 `0` 取对数）。
 
