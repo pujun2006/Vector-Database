@@ -30,7 +30,7 @@ Construction and Updating of Hierarchical Search Paths.py代码实现了一个�
 * `allow_deleted=True` 在建图或修路时允许把已删节点当“跳板”维持连通；仅在最终 `search` 时传 `allow_deleted=False` 过滤已删节点。
 
 
-* **`_select_neighbors_heuristic` 与 `_trim_connections**`：
+* **`_select_neighbors_heuristic` 与 `_trim_connections`**：
 * **多样性选边**：按到中心点距离升序遍历候选点。若某个候选点 `cand_id` 到“已选近邻 `sel_id`”的距离小于它到中心点的距离（说明 `sel_id` 挡在中间、方向更近），则视为被遮挡（`occluded`），先放入 `discarded`；若选不满 `max_m` 个，再从 `discarded` 补齐，避免连边扎堆在同一方向。
 * **连接裁剪**：当某节点连边超过上限时，重新启发式选边并同步清理被剔除邻居上的反向边。
 
