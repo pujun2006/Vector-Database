@@ -14,13 +14,15 @@ $$r = \max_{\mathbf{x}\in S}\, d(\mathbf{x}, \mathbf{c})$$
 
 
 （工程实现中可加极小余量防止浮点舍入误差导致边界点漏判。）
-* **停止条件（叶节点生成）：** 当 $\vert{}S\vert{} \le \text{leaf\_size}$ 或达到最大深度限制时，停止继续分裂，将该节点标记为**叶节点**，直接存储索引列表或对应数据切片。
+* **停止条件（叶节点生成）：** 当 <img width="165" height="34" alt="7356ccfd-b32b-4879-914b-7feaa5469b41" src="https://github.com/user-attachments/assets/d029c7fe-a2a9-4b36-8e36-b216870d70c2" />
+ 或达到最大深度限制时，停止继续分裂，将该节点标记为**叶节点**，直接存储索引列表或对应数据切片。
 
 ---
 
 ### 二、 常见节点分割策略
 
-当 $\vert{}S\vert{} > \text{leaf\_size}$ 时，需要将 $S$ 拆分为左子集 $S_L$ 和右子集 $S_R$。主流分割方式有两类：
+当 <img width="159" height="28" alt="3e7bbf6b-1ccb-4956-bb3a-4fa79b4514ef" src="https://github.com/user-attachments/assets/848a32ca-20ab-4520-a1f0-e9be56a4a479" />
+ 时，需要将 $S$ 拆分为左子集 $S_L$ 和右子集 $S_R$。主流分割方式有两类：
 
 1. **最大跨度/最大方差维度分割（类似 KD-Tree 选轴思路，但用球体包裹）：**
 * 计算 $S$ 在各维度上的取值跨度或方差，选出分布最分散的维度 $d^*$。
