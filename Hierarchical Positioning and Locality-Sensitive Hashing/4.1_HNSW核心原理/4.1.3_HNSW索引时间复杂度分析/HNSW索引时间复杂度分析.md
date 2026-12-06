@@ -59,16 +59,8 @@ $$T_{\text{search}} = O\Big(d \cdot \big(M \log N + \text{efSearch} \cdot M_{\ma
 
 插入单个向量需要经历“高层定位 + 多层建边 + 邻居裁剪”：
 
-1. **高层定位**：从 $L_{\max}$ 下降至 `node_level + 1`，代价为 $O(d \cdot M \log N)$。
-2. **逐层搜索与选边**：新节点期望跨越的层数为 $E[\text{node\_level}] = \sum_{k=1}^{\infty} M^{-k} = \frac{1}{M - 1} = O(1)$（即绝大多数节点只存在于第 $0$ 层和极少数高层）。在每一层执行一次宽度为 `efConstruction` 的 Beam Search，耗时 $O(d \cdot \text{efConstruction} \cdot M)$。
-3. **启发式选边与裁剪（`_select_neighbors_heuristic` / `_trim_connections`）**：
-* 对约 `efConstruction` 个候选点按距离排序：$O(\text{efConstruction} \log(\text{efConstruction}))$。
-* 遮挡判断需将候选点与已选出的至多 $M$ 个邻居两两计算距离，耗时 $O(d \cdot \text{efConstruction} \cdot M)$。
-* 给最多 $M$ 个邻居添加反向边并触发 `_trim_connections`，单次裁剪耗时 $O(d \cdot M^2)$，总计 $O(d \cdot M^3)$（通常 $\text{efConstruction} > M^2$，主导项仍为 Beam Search）。
+<img width="909" height="559" alt="261ba143-b3d0-4332-85f8-31b19eb1c6e2" src="https://github.com/user-attachments/assets/a95e8e4d-02db-4ae8-8f0b-e27de44c3702" />
 
-
-
-因此，**单点插入平均复杂度**为 $O(d \cdot \text{efConstruction} \cdot M \log N)$，**构建 $N$ 个节点的完整索引**为 $O(d \cdot N \log N \cdot \text{efConstruction} \cdot M)$。
 
 ---
 
