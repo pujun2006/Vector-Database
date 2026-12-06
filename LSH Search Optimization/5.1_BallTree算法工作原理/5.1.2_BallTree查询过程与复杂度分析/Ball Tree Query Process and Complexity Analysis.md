@@ -30,7 +30,8 @@ Ball Tree Query Process and Complexity Analysis.py代码实现了一个完整的
 
 * **距离下界剪枝**：在 `_search(node)` 中计算查询点 `q` 到包围球中心的距离 `center_dist`，得到球内点到 `q` 的最小可能距离：
 
-$$\text{lower\_bound} = \max\bigl(0.0,\; \text{center\_dist} - \text{node.radius}\bigr)$$
+<img width="605" height="44" alt="73791121-654c-41a4-b0ac-d080db4cfeee" src="https://github.com/user-attachments/assets/d4c99402-3978-47b0-9335-6a3896a24818" />
+
 
 
 
