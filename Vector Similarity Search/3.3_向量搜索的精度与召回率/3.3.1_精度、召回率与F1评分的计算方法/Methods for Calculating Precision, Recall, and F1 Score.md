@@ -1,4 +1,4 @@
-Methods for Calculating Precision, Recall, and F1 Score.py代码实现了一个完整的**向量搜索 Top-$K$ 检索与评估实验框架**，涵盖数据生成、相似度检索（支持模拟 ANN 近似误差）、多条 Query 评估（宏平均与微平均的 Precision@K、Recall@K、F1@K）以及排序首命中指标 **MRR@K**。
+Methods for Calculating Precision, Recall, and F1 Score.py代码实现了一个完整的**向量搜索 Top-K 检索与评估实验框架**，涵盖数据生成、相似度检索（支持模拟 ANN 近似误差）、多条 Query 评估（宏平均与微平均的 Precision@K、Recall@K、F1@K）以及排序首命中指标 **MRR@K**。
 
 ---
 
@@ -18,7 +18,7 @@ Methods for Calculating Precision, Recall, and F1 Score.py代码实现了一个�
 该函数模拟向量检索引擎返回前 $K$ 个最相似向量的索引列表：
 
 * **ANN 误差模拟**：计算基础相似度分数 `scores = query_vectors @ db_vectors.T` 后，当 `noisy_ann_ratio > 0.0` 时叠加正态扰动 `rng.normal(0.0, noisy_ann_ratio * 0.1, ...)`，模拟近似最近邻（ANN）索引因量化或图/倒排剪枝产生的分数偏差；设为 `0.0` 时退化为精确 Top-$K$ 检索。
-* **高效 Top-$K$ 排序**：先用 `np.argpartition(-scores, kth=..., axis=1)[:, :top_k]` 在 $O(N)$ 平均时间复杂度内选出前 $K$ 个候选索引（不保证内部有序），再取出对应分数并用 `np.argsort(-part_scores, axis=1)` 在长度为 $K$ 的小数组内严格降序排列。
+* **高效 Top-K 排序**：先用 `np.argpartition(-scores, kth=..., axis=1)[:, :top_k]` 在 $O(N)$ 平均时间复杂度内选出前 $K$ 个候选索引（不保证内部有序），再取出对应分数并用 `np.argsort(-part_scores, axis=1)` 在长度为 $K$ 的小数组内严格降序排列。
 
 ---
 
