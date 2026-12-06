@@ -1,11 +1,7 @@
 HNSW（Hierarchical Navigable Small World）的理想平均时间复杂度为：
 
-* **单次查询**：$O(\log N \cdot M \cdot d)$（结合束搜索参数 `efSearch` 后通常写为 $O(d \cdot (\log N \cdot M + \text{efSearch} \cdot M_{\max 0}))$）
-* **单点插入**：$O(\log N \cdot \text{efConstruction} \cdot M \cdot d)$
-* **全量建图**：$O(N \log N \cdot \text{efConstruction} \cdot M \cdot d)$
-* **删除（以上述局部重连实现为例）**：$O(L_{\text{top}} \cdot M^3 \cdot d)$（只涉及局部邻居，与全库规模 $N$ 基本无关）
+<img width="925" height="339" alt="533d0d5a-fca5-4494-bd1e-473b4fb7de7e" src="https://github.com/user-attachments/assets/be2b0a5b-8269-4582-ad94-7973782dc0ef" />
 
-其中 $N$ 为向量总数，$d$ 为向量维度（单次距离计算代价为 $O(d)$），$M$ 为每层最大连边数基准（第 $0$ 层上限 $M_{\max 0} = 2M$）。
 
 ---
 
