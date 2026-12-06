@@ -36,7 +36,7 @@ Ball Tree Query Process and Complexity Analysis.py代码实现了一个完整的
 
 
 当已集齐 `k` 个候选点且 `lower_bound > best[-1][0]` 时，说明该包围球内不可能存在比当前第 `k` 近更近的点，计入 `pruned_nodes` 并直接返回。
-* **叶子精算与 Top-$k$ 维护**：到达叶子节点后批量计算 `np.linalg.norm(node.points - q, axis=1)`，累加 `leaf_dist_evals`，并将更近的 `(距离, 原始索引)` 维护进升序列表 `best`（长度不超过 `k`）。
+* **叶子精算与 Top-k 维护**：到达叶子节点后批量计算 `np.linalg.norm(node.points - q, axis=1)`，累加 `leaf_dist_evals`，并将更近的 `(距离, 原始索引)` 维护进升序列表 `best`（长度不超过 `k`）。
 * **近球优先遍历**：在非叶子节点比较 `d_left` 与 `d_right`，先递归质心更近的子节点，有助于更快收紧 `best[-1][0]` 上界，从而提升另一侧子树的剪枝比例。
 
 ---
