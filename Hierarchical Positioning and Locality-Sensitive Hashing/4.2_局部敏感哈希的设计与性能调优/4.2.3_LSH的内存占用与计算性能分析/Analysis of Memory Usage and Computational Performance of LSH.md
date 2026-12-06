@@ -1,4 +1,4 @@
-Analysis of Memory Usage and Computational Performance of LSH.py这段代码实现了一个**集成了内存分层估算、近似召回评估、候选集过滤率统计与延迟基准测试的多表余弦局部敏感哈希（LSH）评测脚本**，用于定量分析 `(K, L)` 参数对内存占用、建索引耗时、查询耗时与召回精度的影响。
+Analysis of Memory Usage and Computational Performance of LSH.py代码实现了一个**集成了内存分层估算、近似召回评估、候选集过滤率统计与延迟基准测试的多表余弦局部敏感哈希（LSH）评测脚本**，用于定量分析 `(K, L)` 参数对内存占用、建索引耗时、查询耗时与召回精度的影响。
 
 ---
 
@@ -21,7 +21,7 @@ $$\text{sim}(\mathbf{q}, \mathbf{c}_i) = \frac{\mathbf{q} \cdot \mathbf{c}_i}{\V
 
 #### 1. 初始化与超平面参数（`__init__`）
 
-* 参数校验：`num_hashes`（$K$）限制在 `1..62` 之间，确保 `np.int64` 位掩码不会溢出；`num_tables`（$L$）必须大于 0。
+* 参数校验：`num_hashes`（K）限制在 `1..62` 之间，确保 `np.int64` 位掩码不会溢出；`num_tables`（$L$）必须大于 0。
 * **随机超平面张量：** `self.hash_planes` 形状为 `(L, K, D)`，每个哈希表独立维护 $K$ 个 $D$ 维随机法向量。
 * **位权重与哈希表：** `self.bit_weights = 1 << np.arange(K, dtype=np.int64)` 将 $K$ 个布尔位编码为单个整数桶键；`self.tables` 为长度为 $L$ 的字典列表，保存 `bucket_id -> [向量索引]`。
 
