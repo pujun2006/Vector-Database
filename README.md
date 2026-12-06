@@ -7,3 +7,5 @@
 - [Vector Embeddings](./Vector%20Embeddings)
 ### 第三章：向量相似性搜索
 - [Vector Similarity Search](./Vector%20Similarity%20Search)
+### 第四章：分层定位与局部敏感哈希
+- [Hierarchical Positioning and Locality-Sensitive Hashing](./Hierarchical%20Positioning%20and%20Locality-Sensitive%20Hashing)
