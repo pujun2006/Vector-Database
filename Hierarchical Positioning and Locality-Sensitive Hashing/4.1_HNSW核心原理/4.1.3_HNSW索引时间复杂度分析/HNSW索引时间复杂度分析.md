@@ -80,6 +80,7 @@ $$T_{\text{search}} = O\Big(d \cdot \big(M \log N + \text{efSearch} \cdot M_{\ma
 
 对数级复杂度 $O(\log N)$ 依赖于数据分布具有良好的低内在维度（Intrinsic Dimensionality）与可导航性，在以下场景中实际耗时会出现显著退化：
 
-* **高维灾难（Curse of Dimensionality）**：当真实内在维度极高时，向量间距离趋于集中（Distance Concentration），贪心搜索容易陷入局部极小值，必须大幅调高 `efSearch` 才能维持召回率，此时搜索步数会向 $O(N^\alpha)$（$0 < \alpha < 1$）退化。
+* **高维灾难（Curse of Dimensionality）**：当真实内在维度极高时，向量间距离趋于集中（Distance Concentration），贪心搜索容易陷入局部极小值，必须大幅调高 `efSearch` 才能维持召回率，此时搜索步数会向 <img width="229" height="38" alt="7b26c296-37de-4b7e-9275-993df0f842ec" src="https://github.com/user-attachments/assets/eb839978-77bc-4f7e-84ec-70b1b1f0020c" />
+退化。
 * **大量软删除未清理**：若采用墓碑删除而不做局部重连或周期性重建，图上仍需遍历已删节点作为跳板，实际有效度数下降、有效步数上升。
 * **距离计算主导 CPU**：在高维向量（如 $d = 768, 1536, 3072$）下，SIMD 指令优化后的距离计算仍占总耗时的 80% 以上，此时降低 $d$（如 PQ 乘积量化、SQ 标量量化或降维）比单纯调小图参数更能提升吞吐。
