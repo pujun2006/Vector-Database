@@ -36,13 +36,15 @@ $$E[L_{\max}] = O(\log_M N) = O\left(\frac{\log N}{\log M}\right)$$
 
 1. **自顶向下贪心降维（Layer $L_{\max} \to 1$）**：
 * 共有 $O(\log N)$ 层，每层访问 $O(1)$ 个节点，每个节点计算最多 $M$ 个邻居的距离。
-* 耗时：$O(d \cdot M \log N)$。
+* 耗时：<img width="164" height="30" alt="f6c0c6e5-fc32-4584-a4c4-0ad9605e9d3f" src="https://github.com/user-attachments/assets/a1399638-6062-47b7-b504-1f5e5df377ca" />
+。
 
 
 2. **第 0 层束搜索（`_search_layer`）**：
 * 维护大小为 `efSearch` 的动态候选集。平均情况下扩展约 $O(\text{efSearch})$ 个核心节点，每个节点遍历其最多 $M_{\max 0} = 2M$ 个邻居。
 * 每次邻居评估伴随 $O(d)$ 的距离计算，以及 $O(\log(\text{efSearch}))$ 的最小堆/最大堆操作（因通常 $d \gg \log(\text{efSearch})$，堆操作可被距离计算吸收）。
-* 耗时：$O(d \cdot \text{efSearch} \cdot M_{\max 0})$。
+* 耗时：<img width="259" height="34" alt="9b43c4e2-a702-4641-a388-e0a6bde93203" src="https://github.com/user-attachments/assets/efaef1bc-2f29-4179-8362-b29461914ae5" />
+。
 
 
 
