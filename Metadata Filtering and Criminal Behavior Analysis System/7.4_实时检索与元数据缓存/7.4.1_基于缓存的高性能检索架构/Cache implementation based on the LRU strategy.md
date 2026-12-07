@@ -1,4 +1,4 @@
-Cache implementation based on the LRU strategy.py代码实现了一个**线程安全的 LRU（Least Recently Used，最近最少使用）内存缓存类 `LRUCache**`，以及一个带缓存穿透/回源逻辑的查询函数 `query_item` 和完整演示脚本。整体分为**缓存核心类**、**模拟数据源与查询包装**、**测试与失效演示入口**三部分。
+Cache implementation based on the LRU strategy.py代码实现了一个**线程安全的 LRU（Least Recently Used，最近最少使用）内存缓存类 `LRUCache`**，以及一个带缓存穿透/回源逻辑的查询函数 `query_item` 和完整演示脚本。整体分为**缓存核心类**、**模拟数据源与查询包装**、**测试与失效演示入口**三部分。
 
 ---
 
