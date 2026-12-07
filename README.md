@@ -13,3 +13,5 @@
 - [LSH Search Optimization](./LSH%20Search%20Optimization)
 ### 第六章：相似性测量
 - [Similarity measurement](./Similarity%20measurement)
+### 第七章：元数据过滤与犯罪行为分析系统
+- [Metadata Filtering and Criminal Behavior Analysis System](./Metadata%20Filtering%20and%20Criminal%20Behavior%20Analysis%20System)
