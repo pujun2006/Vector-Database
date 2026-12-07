@@ -4,7 +4,8 @@ Case Study of Efficient Book Retrieval.py代码以“10 万本图书 × 128 维�
 
 ### 1. 辅助函数说明
 
-* **`recall_at_k(pred_ids, gt_set)`**：计算近似检索返回的 Top-$K$ 图书 ID 与精确最近邻集合的交集占比（$\frac{\vert{}\text{Pred} \cap \text{GT}\vert{}}{K}$），用于衡量近似搜索保留了多少真实相似图书。
+* **`recall_at_k(pred_ids, gt_set)`**：计算近似检索返回的 Top-K 图书 ID 与精确最近邻集合的交集占比（<img width="90" height="40" alt="77d81271-de26-42ba-a192-90592eee5caf" src="https://github.com/user-attachments/assets/1a3aeedf-4cfb-4fa9-867d-47890cb6cf04" />
+），用于衡量近似搜索保留了多少真实相似图书。
 * **`safe_remove_file(file_path)`**：在删除 `.ann` 索引文件前先检查文件是否存在，并用 `try ... except PermissionError` 捕获占用异常。这能缓解 Windows 下内存映射（`mmap`）句柄延迟释放导致的删除报错。
 
 ---
