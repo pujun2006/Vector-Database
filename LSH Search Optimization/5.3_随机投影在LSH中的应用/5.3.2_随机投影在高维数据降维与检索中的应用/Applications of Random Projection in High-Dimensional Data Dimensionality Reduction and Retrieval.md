@@ -1,4 +1,4 @@
-Applications of Random Projection in High-Dimensional Data Dimensionality Reduction and Retrieval.py代码构建了一个**面向高维最近邻检索的随机投影评估与两阶段检索原型**：以原始高维欧氏距离的 Top-$k$ 作为真值基准，对比**低维直接检索**与**低维初筛 + 高维精排**在多个降维维度下的 `Recall@k` 表现，并输出单个查询点的具体近邻结果。
+Applications of Random Projection in High-Dimensional Data Dimensionality Reduction and Retrieval.py代码构建了一个**面向高维最近邻检索的随机投影评估与两阶段检索原型**：以原始高维欧氏距离的 Top-k 作为真值基准，对比**低维直接检索**与**低维初筛 + 高维精排**在多个降维维度下的 `Recall@k` 表现，并输出单个查询点的具体近邻结果。
 
 ---
 
