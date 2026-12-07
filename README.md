@@ -9,3 +9,5 @@
 - [Vector Similarity Search](./Vector%20Similarity%20Search)
 ### 第四章：分层定位与局部敏感哈希
 - [Hierarchical Positioning and Locality-Sensitive Hashing](./Hierarchical%20Positioning%20and%20Locality-Sensitive%20Hashing)
+### 第五章：LSH搜索优化
+- [LSH Search Optimization](./LSH%20Search%20Optimization)
