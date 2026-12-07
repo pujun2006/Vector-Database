@@ -10,7 +10,7 @@ Design of Annoy’s Index Structure.py代码完整串联了 **Annoy 近似最近
 
 * **`recall_at_k(pred_ids, gt_set)`**：计算近似检索返回的前 $K$ 个结果与精确 Top-K 集合的交集比例（<img width="89" height="40" alt="b118341b-ce3d-4ca7-8244-1d2059861fb4" src="https://github.com/user-attachments/assets/d19f5b9c-55a9-485e-9dd1-a17b2d094d45" />
 ），用于量化近似分区带来的精度损失。
-* **`ToyRandomProjectionNode` / `build_toy_rp_tree` / `route_to_leaf**`：单棵随机投影树的教学原型，与真实 `annoy.AnnoyIndex` 解耦，用于还原三个核心动作：
+* **`ToyRandomProjectionNode` / `build_toy_rp_tree` / `route_to_leaf`**：单棵随机投影树的教学原型，与真实 `annoy.AnnoyIndex` 解耦，用于还原三个核心动作：
 1. 在当前节点子集中随机挑出两个不同点 $p$ 和 $q$，用向量差 `normal = p - q` 作为法向量、中点 `0.5 * (p + q)` 在法向量上的投影作为 `threshold`，等价于线段 $pq$ 的垂直平分超平面。
 2. 按点积投影与 `threshold` 的大小关系将样本拆成 `left_idx` 和 `right_idx`，递归分裂直至子集大小不超过 `max_leaf_size`（或遇到重合点/单侧空集时提前停止，防止死循环）。
 3. `route_to_leaf` 沿超平面判断逐层下沉，返回查询点落入的叶子桶索引与树深度。
