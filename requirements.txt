@@ -10,6 +10,7 @@ transformers==5.20.2
 sentence_transformers==6.3.0
 scipy==1.15.3
 umap-learn==0.6.0
+psutil==7.2.2
 
 
 nltk==3.10.3
