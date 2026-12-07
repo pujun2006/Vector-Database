@@ -10,7 +10,7 @@ $$\cos(\theta) = \frac{\mathbf{u} \cdot \mathbf{v}}{\Vert{}\mathbf{u}\Vert{}_2 \
 
 当所有向量先做 **L2 归一化**（即模长 $\Vert{}\mathbf{x}\Vert{}_2 = 1$）：
 
-1. **点积等价于余弦相似度**：$\hat{\mathbf{u}} \cdot \hat{\mathbf{v}} = \cos(\theta)$，数值越大越相似。
+1. **点积等价于余弦相似度**：<img width="156" height="40" alt="cb826b2b-cc36-4f07-967e-9d775694d84b" src="https://github.com/user-attachments/assets/0bbf6121-8a49-4e4e-9ca2-de812bf865f6" />，数值越大越相似。
 2. **欧氏距离与余弦相似度单调相关**：
 
 $$\Vert{}\hat{\mathbf{u}} - \hat{\mathbf{v}}\Vert{}_2^2 = \Vert{}\hat{\mathbf{u}}\Vert{}_2^2 + \Vert{}\hat{\mathbf{v}}\Vert{}_2^2 - 2(\hat{\mathbf{u}} \cdot \hat{\mathbf{v}}) = 2 - 2\cos(\theta)$$
