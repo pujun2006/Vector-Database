@@ -1,4 +1,4 @@
-Metadata Cache Invalidation and Consistency Management.py代码实现了一个**兼顾淘汰策略、过期时间与并发一致性的元数据缓存类 `ConsistentMetadataCache**`。它在基础 `OrderedDict` LRU 缓存之上，补齐了版本号防乱序回填、TTL 随机抖动、空值短缓存（防穿透）、容量淘汰以及写后失效联动等工程细节。
+Metadata Cache Invalidation and Consistency Management.py代码实现了一个**兼顾淘汰策略、过期时间与并发一致性的元数据缓存类 `ConsistentMetadataCache`**。它在基础 `OrderedDict` LRU 缓存之上，补齐了版本号防乱序回填、TTL 随机抖动、空值短缓存（防穿透）、容量淘汰以及写后失效联动等工程细节。
 
 ---
 
