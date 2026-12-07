@@ -1,4 +1,4 @@
-Applicable Scenarios for Different Distance Metrics.py代码通过 **NumPy** 生成随机三维点集与目标点，调用 **SciPy** 计算每个点到目标点的**欧氏距离（$L_2$）**、**曼哈顿距离（$L_1$）**和**切比雪夫距离（$L_\infty$）**，并在校验输入形状后以对齐表格输出。
+Applicable Scenarios for Different Distance Metrics.py代码通过 **NumPy** 生成随机三维点集与目标点，调用 **SciPy** 计算每个点到目标点的**欧氏距离**、**曼哈顿距离和**切比雪夫距离**，并在校验输入形状后以对齐表格输出。
 
 ---
 
@@ -50,5 +50,5 @@ $$D_{\text{Chebyshev}} \le D_{\text{Euclidean}} \le D_{\text{Manhattan}}$$
 
 
 
-（当且仅当向量差仅在 1 个维度非零时三者相等；当各维度差值相等时，$D_{\text{Chebyshev}}$ 最小、$D_{\text{Manhattan}}$ 最大）。
+（当且仅当向量差仅在 1 个维度非零时三者相等；当各维度差值相等时，切比雪夫距离最小、曼哈顿距离最大）。
 * **性能与扩展性**：当前循环逐点调用 SciPy 函数适合中小规模数据集（几十到几千条）；若后续处理大规模点集或需要距离矩阵，可进一步替换为 NumPy 广播向量化或 `scipy.spatial.distance.cdist`。
