@@ -1,5 +1,9 @@
 **Milvus 分布式集群**采用**存储与计算分离**、**控制平面与数据平面解耦**的云原生架构。所有计算节点（Proxy、Coordinator、各类 Worker）均可独立扩缩容与故障恢复，而持久化状态则集中在外部存储层（元数据存储、WAL 预写日志、对象存储）中。
 
+Milvus读写链路与共享存储如下图所示：
+<img width="1244" height="644" alt="ec23b364-9881-4012-8089-3c032e99907a" src="https://github.com/user-attachments/assets/20514020-8691-4a3c-88a6-cb36b3de5a3e" />
+
+
 ---
 
 ## 一、 集群核心组件与分层职责
