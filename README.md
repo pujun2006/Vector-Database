@@ -21,3 +21,5 @@
 - [Milvus Vector Database Development](./Milvus%20Vector%20Database%20Development)
 ### 第十章：基于FAISS的自动驾驶泊车数据检索系统
 - [FAISS-Based Data Retrieval System for Autonomous Parking](./FAISS-Based%20Data%20Retrieval%20System%20for%20Autonomous%20Parking)
+### 第十一章：基于语义搜索的向量数据库开发
+- [Development of Vector Databases Based on Semantic Search](./Development%20of%20Vector%20Databases%20Based%20on%20Semantic%20Search)
