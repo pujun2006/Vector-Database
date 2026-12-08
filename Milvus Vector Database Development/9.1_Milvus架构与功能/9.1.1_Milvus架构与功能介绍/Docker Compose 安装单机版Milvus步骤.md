@@ -44,6 +44,7 @@ docker compose version
 mkdir -p ~/milvus-standalone && cd ~/milvus-standalone
 
 ```
+如果使用Windows CMD 语法 创建目录并进入，命令为：mkdir %USERPROFILE%\milvus-standalone && cd /d %USERPROFILE%\milvus-standalone
 
 #### 第 2 步：下载官方 `docker-compose.yaml` 文件
 
