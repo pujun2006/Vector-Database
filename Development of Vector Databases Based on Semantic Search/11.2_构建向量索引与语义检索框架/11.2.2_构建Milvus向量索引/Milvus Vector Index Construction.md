@@ -1,4 +1,4 @@
-Milvus Vector Index Construction.py代码基于 `pymilvus` 实现了一个**带元数据过滤与向量索引的 Milvus 建库、落盘、建索引及相似检索流程**，核心链路是：**建立连接 $\rightarrow$ 定义/重建集合 $\rightarrow$ 写入并 `flush()` 落盘 $\rightarrow$ 构建向量索引 $\rightarrow$ `load()` 加载到内存并执行 `search()**`。
+Milvus Vector Index Construction.py代码基于 `pymilvus` 实现了一个**带元数据过滤与向量索引的 Milvus 建库、落盘、建索引及相似检索流程**，核心链路是：**建立连接 $\rightarrow$ 定义/重建集合 $\rightarrow$ 写入并 `flush()` 落盘 $\rightarrow$ 构建向量索引 $\rightarrow$ `load()` 加载到内存并执行 `search()`**。
 
 ---
 
