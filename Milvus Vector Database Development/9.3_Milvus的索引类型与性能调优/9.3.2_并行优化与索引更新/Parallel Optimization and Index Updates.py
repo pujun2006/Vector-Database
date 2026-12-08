@@ -141,9 +141,17 @@ if delete_ids:
     collection.flush()
     print(f"Deleted {len(delete_ids)} existing IDs.")
 
-    # 触发段合并/清理（Compaction）以回收已删除空间并合并零散段
-    utility.compact(COLLECTION_NAME)
-    utility.wait_for_compaction_completed(COLLECTION_NAME)
+    collection.compact()
+    print("Compaction triggered.")
+    for _ in range(30):
+        try:
+            state = collection.get_compaction_state()
+            if getattr(state, "state", None) == 2:
+                break
+        except Exception:
+            break
+        time.sleep(0.5)
+
     utility.wait_for_index_building_complete(COLLECTION_NAME)
     print("Compaction and index maintenance completed.")
 
