@@ -25,8 +25,8 @@ Initial FAISS Development and Differences Between VPU and GPU Versions.py代码�
 ---
 
 ### 三、 运行结果
-<img width="714" height="190" alt="d062223f-6b2e-477c-b29e-f665f1c2a27d" src="https://github.com/user-attachments/assets/6f4a0735-4084-464a-851d-2a3d1bb3a9cd" />
-<img width="650" height="93" alt="11df271a-b87c-4287-b482-3f6f4e8277d7" src="https://github.com/user-attachments/assets/e57eb564-d616-4ae8-a2f7-a9e2a894af0f" />
+<img width="765" height="265" alt="5e9753a5-25e5-4c92-be73-44df6d636650" src="https://github.com/user-attachments/assets/4d33192a-3120-4c26-b836-5812fb49c7bd" />
+
 
 ---
 ### 四、 潜在坑点与进阶优化建议
