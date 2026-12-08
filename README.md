@@ -17,3 +17,5 @@
 - [Metadata Filtering and Criminal Behavior Analysis System](./Metadata%20Filtering%20and%20Criminal%20Behavior%20Analysis%20System)
 ### 第八章：FASII向量数据库开发
 - [FAISS Vector Database Development](./FAISS%20Vector%20Database%20Development)
+### 第九章：Milvus向量数据库开发
+- [Milvus Vector Database Development](./Milvus%20Vector%20Database%20Development)
