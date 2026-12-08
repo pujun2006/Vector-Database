@@ -84,7 +84,8 @@ sudo docker compose ps
 * **`milvus-etcd`**：负责存储 Collection Schema、分区、段状态等集群元数据（默认不向宿主机暴露端口）。
 * **`milvus-minio`**：内置的对象存储服务，用于持久化向量数据段（Segment）、索引文件以及预写日志（WAL）。
 * **`milvus-standalone`**：Milvus 主进程容器，将所有逻辑组件打包运行，对外暴露 `19530` 和 `9091` 端口。
-<img width="1455" height="285" alt="dfefde5f-557a-42ad-89eb-ab706cb3b9c3" src="https://github.com/user-attachments/assets/4b17377e-594f-499d-ba99-de8fc2ca7ddd" />
+<img width="1450" height="295" alt="e892add0-c356-4aa6-993c-b98953f52768" src="https://github.com/user-attachments/assets/80106ebf-1865-4d73-958c-239cc1c82e40" />
+
 
 *(注：在 Milvus 2.6.x 及 3.x 版本中，消息队列默认采用内嵌的 **Woodpecker**，直接以 MinIO 对象存储作为 WAL 后端，因此不再需要额外启动独立的 Pulsar 或 Kafka 容器。)*
 
