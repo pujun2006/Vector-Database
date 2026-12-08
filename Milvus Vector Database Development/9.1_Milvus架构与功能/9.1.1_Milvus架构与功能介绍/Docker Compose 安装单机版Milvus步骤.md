@@ -155,6 +155,7 @@ res = client.search(
 print("检索结果:", res)
 
 ```
+<img width="1466" height="39" alt="af433414-a3af-48d0-acb2-1bc1b241886a" src="https://github.com/user-attachments/assets/6ff69ff1-5b2e-4b87-bebf-294605f022c1" />
 
 如果能正常打印出匹配结果，说明单机版部署已完全可用。此外，你也可以在浏览器访问 `http://<服务器IP>:9091/webui/` 查看内置的 Web 管理界面。
 
