@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package faiss_dist;
+
+service FaissService {
+  // 支持单条或多条查询向量 (nq, d)，序列化为 contiguous float32 字节流
+  rpc Search (SearchRequest) returns (SearchResponse);
+}
+
+message SearchRequest {
+  bytes query_bytes = 1;
+  int32 num_queries = 2;
+  int32 dimension = 3;
+  int32 k = 4;
+}
+
+message SingleQueryResult {
+  repeated int64 indices = 1;
+  repeated float distances = 2;
+}
+
+message SearchResponse {
+  repeated SingleQueryResult results = 1;
+}
