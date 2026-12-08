@@ -57,7 +57,10 @@ mkdir %USERPROFILE%\milvus-standalone && cd /d %USERPROFILE%\milvus-standalone
 wget https://github.com/milvus-io/milvus/releases/download/v3.0.7/milvus-standalone-docker-compose.yaml -O docker-compose.yaml
 
 ```
-
+如果使用Windows CMD 中下载，命令为：
+```bash
+curl -L https://github.com/milvus-io/milvus/releases/download/v3.0.7/milvus-standalone-docker-compose.yaml -o docker-compose.yaml
+```
 *(可选校验)*：下载完成后，可通过 `sha256sum docker-compose.yaml` 核对官方 Release 页面提供的校验值，确保文件完整。
 
 #### 第 3 步：后台启动 Milvus 服务
