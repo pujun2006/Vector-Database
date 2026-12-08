@@ -16,4 +16,4 @@
 ### 第七章：元数据过滤与犯罪行为分析系统
 - [Metadata Filtering and Criminal Behavior Analysis System](./Metadata%20Filtering%20and%20Criminal%20Behavior%20Analysis%20System)
 ### 第八章：FASII向量数据库开发
-—— [FAISS Vector Database Development](./FAISS%20Vector%20Database%20Development)
+- [FAISS Vector Database Development](./FAISS%20Vector%20Database%20Development)
