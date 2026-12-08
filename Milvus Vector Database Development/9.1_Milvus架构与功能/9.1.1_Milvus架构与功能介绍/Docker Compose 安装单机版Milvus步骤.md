@@ -165,7 +165,7 @@ print("检索结果:", res)
 
 如果需要在生产或局域网环境中使用，通常需要调整内存限制、日志级别或**开启账号密码认证**（默认未开启鉴权）：
 
-1. **创建自定义配置文件 `user.yaml**`（`user.yaml` 中的配置项会自动覆盖镜像内的默认 `milvus.yaml`）：
+1. **创建自定义配置文件 `user.yaml`**（`user.yaml` 中的配置项会自动覆盖镜像内的默认 `milvus.yaml`）：
 ```yaml
 common:
   security:
@@ -177,7 +177,7 @@ log:
 ```
 
 
-2. **挂载到 `docker-compose.yaml**`：
+2. **挂载到 `docker-compose.yaml`**：
 在 `docker-compose.yaml` 的 `standalone` 服务下找到 `volumes` 节点，新增一行映射：
 ```yaml
 volumes:
