@@ -20,4 +20,4 @@
 ### 第九章：Milvus向量数据库开发
 - [Milvus Vector Database Development](./Milvus%20Vector%20Database%20Development)
 ### 第十章：基于FAISS的自动驾驶泊车数据检索系统
-- [FAISS-Based Data Retrieval System for Autonomous Parking](./FAISS-Based%20Data%20Retrieval%20System%20for%20Autonomou%20Parking)
+- [FAISS-Based Data Retrieval System for Autonomous Parking](./FAISS-Based%20Data%20Retrieval%20System%20for%20Autonomous%20Parking)
